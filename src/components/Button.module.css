@@ -5,7 +5,7 @@
   gap: 8px;
   font-family: var(--font-sans);
   font-weight: 500;
-  border-radius: 8px;
+  border-radius: 6px;
   white-space: nowrap;
   text-decoration: none;
   transition: background-color 0.15s ease, border-color 0.15s ease,
@@ -34,7 +34,18 @@
   padding: 14px 24px;
 }
 
-/* Primary */
+/* Accent — green button (primary CTA) */
+.variant-accent {
+  background-color: var(--color-accent);
+  color: var(--color-black);
+  font-weight: 500;
+}
+
+.variant-accent:hover {
+  opacity: 0.9;
+}
+
+/* Primary (black) */
 .variant-primary {
   background-color: var(--color-black);
   color: var(--color-white);
@@ -44,26 +55,24 @@
   opacity: 0.85;
 }
 
-/* Secondary (on light) */
+/* Secondary on light — dark bg, white text */
 .variant-secondary {
-  background-color: transparent;
-  border-color: var(--color-border-dark);
-  color: var(--color-text-dark);
-}
-
-.variant-secondary:hover {
-  background-color: var(--color-bg-light);
-}
-
-/* Secondary dark (on black) */
-.variant-secondary-dark {
-  background-color: transparent;
-  border-color: rgba(255, 255, 255, 0.25);
+  background-color: var(--color-text-heading);
   color: var(--color-white);
 }
 
+.variant-secondary:hover {
+  opacity: 0.88;
+}
+
+/* Secondary on dark — light grey bg, dark text */
+.variant-secondary-dark {
+  background-color: var(--color-bg-grey);
+  color: var(--color-text-heading);
+}
+
 .variant-secondary-dark:hover {
-  background-color: rgba(255, 255, 255, 0.08);
+  opacity: 0.88;
 }
 
 .icon {

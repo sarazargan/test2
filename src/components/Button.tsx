@@ -3,7 +3,7 @@ import type { ReactNode } from 'react'
 import styles from './Button.module.css'
 
 type Size = 'sm' | 'md' | 'lg'
-type Variant = 'primary' | 'secondary' | 'secondary-dark'
+type Variant = 'primary' | 'secondary' | 'secondary-dark' | 'accent'
 
 interface ButtonProps {
   children: ReactNode
